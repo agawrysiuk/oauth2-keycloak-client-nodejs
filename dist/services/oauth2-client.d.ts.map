@@ -1,0 +1,1 @@
+{"version":3,"file":"oauth2-client.d.ts","sourceRoot":"","sources":["../../src/services/oauth2-client.ts"],"names":[],"mappings":"AASA;;;;;GAKG;AACH,cAAM,YAAY;IAChB,OAAO,CAAC,KAAK,CAAuB;IACpC,OAAO,CAAC,cAAc,CAAa;IAEnC;;;;;;;;OAQG;IACG,QAAQ,IAAI,OAAO,CAAC,MAAM,CAAC;IA6BjC;;;;;;OAMG;IACG,cAAc,IAAI,OAAO,CAAC,MAAM,CAAC,MAAM,EAAE,MAAM,CAAC,CAAC;CAOxD;AAGD,eAAO,MAAM,YAAY,cAAqB,CAAC"}
